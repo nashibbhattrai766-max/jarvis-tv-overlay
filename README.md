@@ -27,6 +27,10 @@ Tested on a Google TV box (Android TV 14).
 | **What's playing** | A notification listener tells Jarvis what's on (title, position) |
 | **What's this?** | An accessibility service reads the words on screen, **only when asked**, so Jarvis can say what you're looking at. Nothing is stored |
 
+The same TV can also be driven from the [TouchDeck](https://github.com/nashibbhattrai766-max/touchdeck) rooms page (sample data):
+
+![TV remote on the deck](images/deck-tv-remote.png)
+
 ## How it talks to Jarvis
 
 ```mermaid
