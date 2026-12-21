@@ -1,0 +1,14 @@
+# build output and local machine settings
+build/
+app/build/
+.gradle/
+local.properties
+*.apk
+*.aab
+*.keystore
+*.jks
+*.bak*
+.idea/
+*.iml
+__pycache__/
+*.pyc

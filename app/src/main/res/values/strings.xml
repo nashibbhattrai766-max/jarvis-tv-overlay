@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="screen_text_description">Lets your home assistant read the titles on screen when you ask it what you\'re looking at. Only read on request; nothing is stored.</string>
+</resources>
